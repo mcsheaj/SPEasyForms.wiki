@@ -17,7 +17,7 @@ The drag and drop activity takes place on the container representation on the le
 <br>
 </div><div class="ClearBoth"></div><h3>End User Documentation v2015.01</h3>
 <ul>
-<li><strong><a title="Installing SPEasyForms in Farms Where Sandbox Solutions are not an Option" href="https://speasyforms.com/2017/02/07/installing-speasyforms-in-farms-where-sandbox-solutions-are-not-an-option/">Installing SPEasyForms in Farms Where Sandbox
+<li><strong><a title="Installing SPEasyForms in Farms Where Sandbox Solutions are not an Option" href="http://speasyforms.com/2017/02/07/installing-speasyforms-in-farms-where-sandbox-solutions-are-not-an-option/">Installing SPEasyForms in Farms Where Sandbox
  Solutions are not an Option</a></strong>&nbsp;- SPEasyForms is normally installed as a sandbox solution, but it really isn't dependent on the sandbox.&nbsp; If sandbox solutions are not enabled in your environment, these instructions will tell you how to install
  it manually (and not that manually either, I do most of the work for you in a javascript page).
 </li></ul>
